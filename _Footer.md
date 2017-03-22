@@ -1,2 +1,2 @@
 - [nonlinear.nyc/tile](http://nonlinear.nyc/tile)
-- errors? questions? contact me [via email](info@nicholasfrota.com?subject=Nonlinear Tile) or [twitter](http://twitter.com/nonlinear) and I can help you out. For real.
+- errors? questions? contact me at info@nicholasfrota.com or [twitter](http://twitter.com/nonlinear) and I can help you out. For real.
